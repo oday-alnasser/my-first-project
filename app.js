@@ -1,0 +1,10 @@
+﻿let userName="oday al nasser";
+let age=21;
+let country="Syria";
+let myGoal="full stack developer and AI Agent Builder";
+let isStudent=true;
+console.log("My Name is " + userName);
+console.log("My Age is " + age);
+console.log("My Country is " + country);
+console.log("My Goal is " + myGoal);
+console.log("I am a student: " + isStudent);

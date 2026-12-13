@@ -1,0 +1,51 @@
+h1 {
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+h2 {
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+body {
+    background-color: rgb(6, 95, 90);
+    font-family: Arial, sans-serif;
+}
+.about-me{
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    line-height: 1.5;
+}
+#name {
+    color: gold;
+    font-size: 18px;
+}
+#age {
+    color: gold;
+    font-size: 18px;
+}
+.skill {
+    background-color: rgba(120, 11, 215, 0.1);
+    border: 1px solid rgba(197, 169, 169, 0.4);
+    padding: 15px 25px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    border: 2px solid rgb(13, 3, 4);
+    border-radius: 20px;
+    box-shadow: 0px 4px 0px 5px rgba(0, 0, 0, 0.2);
+}
+.profile-picture {
+    background-color: rgb(131, 69, 153);
+}
+button {
+    background-color: rgb(14, 2, 3);
+    color: rgb(255, 255, 255);
+    border: 2px dashed rgb(9, 4, 4);
+    padding: 5px 10px;
+    cursor: pointer;
+    margin: 10px;
+}
+hr {
+    border: 2px dotted rgb(0, 0, 0);
+    margin: 20px 0;
+}
